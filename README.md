@@ -2,7 +2,7 @@
 
 Este repositorio contiene ejemplos de integración de los componentes de autocaptura de documentos y rostro, distribuidos mediante archivos JavaScript compilados para su implementación en proyectos **Vanilla JavaScript**.
 
-**Versión de la integración: 8.0.0**
+**Versión de la integración: 8.1.0**
 
 ## Componentes disponibles
 
@@ -10,6 +10,7 @@ Este repositorio contiene ejemplos de integración de los componentes de autocap
 - **face-autocapture:** captura automática del rostro mediante cámara, sin desafío de prueba de vida.
 - **face-autocapture-iris-challenge:** captura facial con desafío de prueba de vida basado en el acercamiento del iris.
 - **face-autocapture-multirange-challenge:** captura facial con desafíos de prueba de vida mediante diferentes rangos de acercamiento del rostro.
+- **face-autocapture-smile:** captura facial mediante la tecnología Smile Liveness.
 
 ## Información importante
 
@@ -17,14 +18,16 @@ A partir de la versión **7.0.0**, se modificó el proceso de integración de lo
 
 Con la versión **8.0.0** se introdujeron nuevas actualizaciones y mejoras en la integración, incluyendo cambios en la estructura y organización de los archivos, así como la incorporación de nuevos componentes de captura facial.
 
-### Novedades de la versión 8.0.0
+Con la versión **8.1.0** se incorpora un nuevo componente independiente de autocaptura facial mediante Smile Liveness, ampliando las alternativas disponibles para la integración de mecanismos de prueba de vida.
+
+### Novedades de la versión 8.1.0
 
 Los principales cambios de esta versión son:
 
-- **Actualización de la estructura de archivos:** se reorganizaron los archivos y directorios de distribución para facilitar la integración y el mantenimiento de los componentes.
-- **Nuevo componente de captura facial:** se incorporó `face-autocapture-multirange-challenge`, que permite realizar desafíos de prueba de vida mediante diferentes rangos de acercamiento del rostro.
-- **Actualización de los componentes existentes:** se incluyen mejoras y actualizaciones en los componentes disponibles.
-- **Estandarización de la distribución:** se mantiene el esquema de archivos JavaScript compilados y recursos locales necesarios para ejecutar cada componente.
+- **Nuevo componente Smile Liveness:** incorporación de `face_autocapture_smile.min.js`, que permite ejecutar un proceso de autocaptura facial mediante la tecnología Smile Liveness.
+- **Integración independiente:** Smile Liveness se distribuye como un componente JavaScript independiente, sin modificar los mecanismos de autocaptura facial existentes.
+- **Compatibilidad:** se mantiene la estructura de integración y distribución utilizada por los componentes anteriores.
+- **Documentación:** se incorpora la documentación específica para la integración y ejecución del nuevo componente.
 
 ### Nueva forma de distribución
 
@@ -56,6 +59,7 @@ Se deben considerar los siguientes aspectos:
 - La carpeta `dot-assets` debe conservar su estructura y contenido originales.
 - No se debe alojar la carpeta `dot-assets` en un servidor externo diferente al utilizado para servir los scripts.
 - Cada componente debe utilizar los recursos correspondientes a su propia distribución y versión.
+- Los componentes de autocaptura facial se distribuyen de manera independiente y pueden integrarse según las necesidades de cada aplicación.
 
 **Nota:** Estas indicaciones de distribución local aplican a partir de la versión 7.0.0. Las versiones anteriores mantienen su mecanismo de integración mediante CORS y requieren solicitar acceso para utilizar los componentes.
 
@@ -67,6 +71,7 @@ Consulta la documentación y los ejemplos de implementación disponibles para ca
 - [face-autocapture](./face-autocapture/)
 - [face-autocapture-iris-challenge](./face-autocapture-iris-challenge/)
 - [face-autocapture-multirange-challenge](./face-autocapture-multirange-challenge/)
+- [face-autocapture-smile](./face-autocapture-smile/)
 
 ## Ejecución local
 
