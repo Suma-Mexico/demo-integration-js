@@ -24,10 +24,11 @@ Con la versión **8.1.0** se incorpora un nuevo componente independiente de auto
 
 Los principales cambios de esta versión son:
 
+- **Mejoras en autocaptura de documentos:** optimización de los criterios de evaluación de calidad de imagen, incorporando configuraciones diferenciadas según el dispositivo utilizado (móvil o escritorio).
 - **Nuevo componente Smile Liveness:** incorporación de `face_autocapture_smile.min.js`, que permite ejecutar un proceso de autocaptura facial mediante la tecnología Smile Liveness.
 - **Integración independiente:** Smile Liveness se distribuye como un componente JavaScript independiente, sin modificar los mecanismos de autocaptura facial existentes.
 - **Compatibilidad:** se mantiene la estructura de integración y distribución utilizada por los componentes anteriores.
-- **Documentación:** se incorpora la documentación específica para la integración y ejecución del nuevo componente.
+- **Documentación:** actualización de la documentación de autocaptura de documentos e incorporación de la documentación específica para la integración y ejecución del nuevo componente.
 
 ### Nueva forma de distribución
 
