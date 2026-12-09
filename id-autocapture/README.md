@@ -1,6 +1,6 @@
 # Integración y Pruebas de autocapture.min.js
 
-**Versión del componente: 8.0.0**
+**Versión del componente: 8.1.0**
 
 ## Índice
 
@@ -577,6 +577,32 @@ Si tienes alguna pregunta o necesitas información adicional, contacta al equipo
 ---
 
 ## <a id="changelog"></a>7. Registro de cambios
+
+### 8.1.0 - 09/12/2026
+
+#### Mejoras
+
+- Optimización de los criterios de evaluación de calidad de imagen durante el proceso de autocaptura de documentos.
+- Incorporación de una configuración dinámica de evaluación de calidad según el tipo de dispositivo detectado.
+- Adaptación de los controles de calidad para dispositivos móviles, incorporando validaciones de resolución, enfoque, reflejos, perspectiva, oclusión y límites del documento.
+- Optimización de los criterios de evaluación para dispositivos de escritorio, priorizando la detección de reflejos, oclusiones y límites del documento.
+- Ajuste de los umbrales de resolución y ángulo de captura para dispositivos móviles, con el objetivo de mejorar la tolerancia durante la detección.
+- Configuración dinámica de la validación de enfoque según el dispositivo utilizado.
+- Incorporación de parámetros específicos para controlar la tolerancia de oclusión del documento durante la evaluación de calidad.
+- Ajuste del proceso de inicialización de captura mediante un tiempo de espera de procesamiento de 2000 ms y la habilitación del control de movimiento durante la captura.
+
+#### Compatibilidad
+
+- Incorporación de detección del tipo de dispositivo para adaptar automáticamente los criterios de evaluación de calidad.
+- Mantenimiento del mecanismo de integración y comunicación mediante `window.postMessage`.
+- Se conserva la configuración de idioma mediante el atributo `data-language`.
+- Se mantiene el mecanismo de distribución del componente mediante el archivo JavaScript compilado, sin requerir la carpeta `dot-assets` para la autocaptura de documentos.
+
+#### Documentación
+
+- Actualización del registro de cambios correspondiente a la versión 8.1.0.
+- Actualización de la versión del componente y de la documentación de integración y pruebas.
+- Documentación de las mejoras de evaluación de calidad de imagen según el dispositivo utilizado.
 
 ### 8.0.0 - 19/11/2026
 
