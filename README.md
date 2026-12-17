@@ -64,6 +64,12 @@ Se deben considerar los siguientes aspectos:
 
 **Nota:** Estas indicaciones de distribución local aplican a partir de la versión 7.0.0. Las versiones anteriores mantienen su mecanismo de integración mediante CORS y requieren solicitar acceso para utilizar los componentes.
 
+## De la captura a la verificación
+
+Para capturar el frente y el reverso de una identificación, empieza con `id-autocapture`. Si el flujo también requiere una selfie, elige el ejemplo de captura facial según el desafío que necesites. La captura por sí sola no confirma la identidad del usuario.
+
+Consulta la [API de verificación de identidad de SUMA México](https://www.sumamexico.com/api-verificacion-identidad) para planear cómo conectar la captura del documento y el rostro con la evaluación de la solicitud.
+
 ## Ejemplos de integración
 
 Consulta la documentación y los ejemplos de implementación disponibles para cada componente:
