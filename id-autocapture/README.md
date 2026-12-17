@@ -1,6 +1,6 @@
 # Integración y Pruebas de autocapture.min.js
 
-**Versión del componente: 8.1.0**
+**Versión del componente: 8.1.1**
 
 ## Índice
 
@@ -577,6 +577,26 @@ Si tienes alguna pregunta o necesitas información adicional, contacta al equipo
 ---
 
 ## <a id="changelog"></a>7. Registro de cambios
+
+### 8.1.1 - 17/12/2026
+
+#### Mejoras
+
+- Ampliación del área de visualización del frame de autocaptura de documentos, permitiendo visualizar y realizar capturas de mayor tamaño.
+- Ajuste de los estilos del componente para optimizar la distribución y adaptación del frame al espacio disponible.
+- Mejora de la presentación visual del componente, aprovechando de manera más eficiente el espacio del contenedor de captura.
+
+#### Compatibilidad
+
+- Se mantiene el mecanismo de integración y comunicación mediante `window.postMessage`.
+- Se conserva la configuración de idioma mediante el atributo `data-language`.
+- Se mantiene el mecanismo de distribución del componente mediante el archivo JavaScript compilado, sin requerir la carpeta `dot-assets` para la autocaptura de documentos.
+
+#### Documentación
+
+- Actualización del registro de cambios correspondiente a la versión 8.1.1.
+- Actualización de la versión del componente y de la documentación de integración y pruebas.
+- Actualización de los estilos y ajustes de presentación del área de autocaptura de documentos.
 
 ### 8.1.0 - 09/12/2026
 
