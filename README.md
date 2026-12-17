@@ -2,7 +2,7 @@
 
 Este repositorio contiene ejemplos de integración de los componentes de autocaptura de documentos y rostro, distribuidos mediante archivos JavaScript compilados para su implementación en proyectos **Vanilla JavaScript**.
 
-**Versión de la integración: 8.1.0**
+**Versión de la integración: 8.1.1**
 
 ## Componentes disponibles
 
